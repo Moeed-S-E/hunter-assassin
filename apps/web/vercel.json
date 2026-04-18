@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "buildCommand": "cd ../.. && npx turbo run build --filter=@hunter/web",
+  "installCommand": "cd ../.. && npm install",
+  "outputDirectory": "dist",
+  "framework": "vite"
+}

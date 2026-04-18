@@ -1,0 +1,41 @@
+:root {
+  --neon-orange: #ff4f1a;
+  --neon-cyan: #00ffff;
+  --bg-dark: #09090b;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-dark);
+  font-family: 'Inter', sans-serif;
+  color: white;
+}
+
+/* Premium Glassmorphism Logic */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.neon-border {
+  border: 1px solid var(--neon-orange);
+  box-shadow: 0 0 10px rgba(255, 79, 26, 0.2), inset 0 0 10px rgba(255, 79, 26, 0.1);
+}
+
+.glitch-anim {
+  animation: glitch 1.5s infinite;
+}
+
+@keyframes glitch {
+  0% { transform: translate(0) }
+  20% { transform: translate(-2px, 1px) }
+  40% { transform: translate(-1px, -1px) }
+  60% { transform: translate(2px, 1px) }
+  80% { transform: translate(1px, -1px) }
+  100% { transform: translate(0) }
+}
